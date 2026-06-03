@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>课程管理</h2>
+<form method="post">
+    课程名：<input name="name">
+    <button type="submit">添加</button>
+</form>
+
+<ul>
+{% for c in courses %}
+<li>{{c.name}}</li>
+{% endfor %}
+</ul>
+{% endblock %}

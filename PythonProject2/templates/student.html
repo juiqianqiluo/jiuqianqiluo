@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>学生管理</h2>
+<form method="post">
+    学号：<input name="sid">
+    姓名：<input name="name">
+    班级：<input name="class_name">
+    <button type="submit">添加</button>
+</form>
+
+<table>
+<tr><th>ID</th><th>学号</th><th>姓名</th><th>班级</th></tr>
+{% for s in students %}
+<tr>
+    <td>{{s.id}}</td>
+    <td>{{s.sid}}</td>
+    <td>{{s.name}}</td>
+    <td>{{s.class_name}}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}
